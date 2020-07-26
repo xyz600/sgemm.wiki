@@ -64,7 +64,7 @@ rate: 0.116055
        9.481210648 seconds time elapsed
 ```
 
-## Register Blocking
+## Register Blocking(2 x 8)
 
 ```
 average cpu time: 301465[us]
