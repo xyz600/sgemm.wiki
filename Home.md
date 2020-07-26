@@ -1,6 +1,6 @@
 結果まとめ
 
-## 並び替えた i-k-j loop
+## cache blocking
 
 ```
 test passed.
@@ -30,38 +30,6 @@ rate: 0.0797843
    <not supported>      L1-dcache-prefetch-misses                                   
 
       12.771963384 seconds time elapsed
-```
-
-## cache blocking
-
-```
-test passed.
-average cpu time: 845053[us]
-Gflops: 8.13197e+10
-ideal Gflops: 8.256e+11
-rate: 0.0984977
-
- Performance counter stats for 'system wide':
-
-   758,648,630,456      cycles                                                        (38.46%)
-   549,251,215,886      instructions              #    0.72  insn per cycle                                              (38.49%)
-   195,518,647,778      cache-references                                              (38.50%)
-    79,526,993,347      cache-misses              #   40.675 % of all cache refs      (38.50%)
-   <not supported>      bus-cycles                                                  
-   445,290,568,522      L1-dcache-loads                                               (38.50%)
-    86,301,740,106      L1-dcache-load-misses     #   19.38% of all L1-dcache hits    (38.49%)
-   <not supported>      LLC-loads                                                   
-   <not supported>      LLC-load-misses                                             
-    11,077,163,104      L1-icache-loads                                               (38.45%)
-        97,769,553      L1-icache-load-misses                                         (38.45%)
-    11,580,779,668      dTLB-loads                                                    (38.45%)
-        36,998,756      dTLB-load-misses          #    0.32% of all dTLB cache hits   (38.44%)
-         2,920,021      iTLB-loads                                                    (38.43%)
-         1,689,875      iTLB-load-misses          #   57.87% of all iTLB cache hits   (38.44%)
-    33,302,999,505      L1-dcache-prefetches                                          (38.43%)
-   <not supported>      L1-dcache-prefetch-misses                                   
-
-      10.879097748 seconds time elapsed
 ```
 
 ## SIMD 化 + loop unroll
