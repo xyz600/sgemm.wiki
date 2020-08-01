@@ -94,3 +94,34 @@ rate: 0.276104
 
        5.361694876 seconds time elapsed
 ```
+
+## register blocking (3 x 4 + 3 x 4 + 2 x 4)
+
+```
+average cpu time: 191344[us]
+Gflops: 3.59141e+11
+ideal Gflops: 8.256e+11
+rate: 0.435006
+
+ Performance counter stats for 'system wide':
+
+   201,780,994,737      cycles                                                        (38.28%)
+   215,491,302,621      instructions              #    1.07  insn per cycle                                              (38.40%)
+    50,007,300,436      cache-references                                              (38.47%)
+     1,411,449,035      cache-misses              #    2.822 % of all cache refs      (38.56%)
+   <not supported>      bus-cycles                                                  
+    83,121,940,821      L1-dcache-loads                                               (38.66%)
+    30,106,904,825      L1-dcache-load-misses     #   36.22% of all L1-dcache hits    (38.74%)
+   <not supported>      LLC-loads                                                   
+   <not supported>      LLC-load-misses                                             
+     4,550,269,673      L1-icache-loads                                               (38.69%)
+        16,232,673      L1-icache-load-misses                                         (38.61%)
+     9,119,964,149      dTLB-loads                                                    (38.53%)
+        95,808,118      dTLB-load-misses          #    1.05% of all dTLB cache hits   (38.43%)
+         1,159,233      iTLB-loads                                                    (38.35%)
+           593,674      iTLB-load-misses          #   51.21% of all iTLB cache hits   (38.26%)
+    11,622,080,818      L1-dcache-prefetches                                          (38.27%)
+   <not supported>      L1-dcache-prefetch-misses                                   
+
+       4.394350111 seconds time elapsed
+```
